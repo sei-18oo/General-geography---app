@@ -1,0 +1,27 @@
+{
+  "name": "地理学習アプリ - 高校地理総合",
+  "short_name": "地理学習",
+  "description": "高校地理の学習アプリ。地図・地球儀、交通・物流、地形図、地震・火山の49問を収録。オフライン対応で、いつでもどこでも学習できます。",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4F46E5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "reference"],
+  "lang": "ja",
+  "dir": "ltr"
+}
